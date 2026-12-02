@@ -3,6 +3,7 @@ int main()
 {
   int a=10;
   int b=20;
+  //add two numbers
   int sum =a+b;
   printf("%d",sum);
   return 0;
